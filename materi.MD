@@ -17,7 +17,7 @@ Universitas Islam Indonesia (FBE UII)
 
 # I. PENGANTAR
 
-### 1. Memahami Kondisi dan Karakteristik Mahasiswa
+### 1. Memahami Kondisi dan Karakteristik Mahasiswa dan Anggaran
 
 - Refleksi. Apakah seluruh mahasiswa UII memiliki kemampuan finansial yang sama?
 - Kontribusi SPP mahasiswa terhadap keberlangsungan operasional pendidikan?
