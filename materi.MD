@@ -19,8 +19,8 @@ Universitas Islam Indonesia (FBE UII)
 
 ### 1. Memahami Kondisi dan Karakteristik Mahasiswa
 
-- Apakah seluruh mahasiswa UII memiliki kemampuan finansial yang sama?
-- Bagaimana kontribusi SPP mahasiswa terhadap keberlangsungan operasional pendidikan?
+- Refleksi. Apakah seluruh mahasiswa UII memiliki kemampuan finansial yang sama?
+- Kontribusi SPP mahasiswa terhadap keberlangsungan operasional pendidikan?
 - Bagaimana institusi mengelola anggaran secara efektif dengan tetap mengutamakan kualitas layanan pendidikan?
 
 ### 2. Pentingnya Layanan Prima (Excellent Service)
