@@ -34,8 +34,19 @@ NASHEED
 
 Traditional Islamic nasheed, MALE vocal ensemble, only rebana percussion, no modern instruments, no synth, no strings, spiritual Arabic atmosphere, rich vocal harmonies, authentic Middle Eastern percussion, cinematic Islamic choir
 
+III. DASHBOARD
+Dashboard adalah tampilan halaman utama yang menyajikan informasi penting, data, indikator, dan aktivitas dalam satu tempat sehingga pengguna dapat memantau kondisi serta mengambil keputusan dengan cepat.
+Akademik adalah segala sesuatu yang berkaitan dengan dunia pendidikan, ilmu pengetahuan, pembelajaran, penelitian, dan kegiatan ilmiah yang diselenggarakan oleh lembaga pendidikan, seperti sekolah, perguruan tinggi, atau universitas.
+Pengertian Akademik dalam Perguruan Tinggi
+Dalam konteks universitas, akademik mencakup seluruh kegiatan yang berkaitan dengan proses pendidikan dan pencapaian kompetensi mahasiswa, mulai dari penerimaan mahasiswa hingga kelulusan.
+
+IV. RANCANGAN DASHBORD AKADEMIK
+
+Design:
+
 fbeuii.blogspot.com
 
+Sampel:
 fbegpt.blogspot.com
 fbegpt-admin.blogspot.com
 password fbeuii
