@@ -1,52 +1,76 @@
-COVER:
+# SHARING SESSION
+## PERANCANGAN DASHBOARD AKADEMIK
+### Transformasi Digital untuk Meningkatkan Kualitas Layanan Administrasi Akademik
 
-SHARRING SESSION
-Perancangan Dashboard Akademik
-oleh:
-Edi Haryono
-Kepala Divisi Administrasi Akademik FBE UII
+Oleh:
 
-Media Sosial Dakwah:
-facebook: https://www.facebook.com/edi.haryono.92
-youtube: youtube.com/@energipositif
+Edi Haryono  
+Kepala Divisi Administrasi Akademik  
+Fakultas Bisnis dan Ekonomika  
+Universitas Islam Indonesia (FBE UII)
 
-I. PENGANTAR
-APAKAH MAHASISWA UII KAYA?
+Media Sosial – Dakwah Tendik
+- Facebook: https://www.facebook.com/edi.haryono.92
+- YouTube: https://youtube.com/@energipositif
 
+---
 
-II. PENGGUNAAN AI Dakwah Tendik (Hibur dan Dakwah)
-1. https://suno.com/invite/@energipositif
+# I. PENGANTAR
 
-Buatlah lirik lagu untuk suno: tema: dakwah, islami:
-Sampel: https://docs.google.com/spreadsheets/d/1h1njJkZ95pRLc6KFdT75st7nTVnIbqglq6t7q_kXGl8/edit?usp=sharing
+### 1. Memahami Kondisi dan Karakteristik Mahasiswa
 
-2. Pixverse (motivaiprivatelimited.sjv.io/xJYPd3)
-3. Gemini
+- Apakah seluruh mahasiswa UII memiliki kemampuan finansial yang sama?
+- Bagaimana kontribusi SPP mahasiswa terhadap keberlangsungan operasional pendidikan?
+- Bagaimana institusi mengelola anggaran secara efektif dengan tetap mengutamakan kualitas layanan pendidikan?
 
-Tingkatkan resolusi tertinggi, detail, menggunakan hijab. menggunakan hijab terlaris 2027, warna kekinian. Ukuran 16:9 detai untuk pixverse.ai
+### 2. Pentingnya Layanan Prima (Excellent Service)
 
-STYLE: 
-HADROH
+Perguruan tinggi dituntut untuk memberikan layanan akademik yang cepat, tepat, transparan, aman, dan mudah diakses.
 
-All FEMALE voice, traditional Indonesian hadroh, rebana ensemble, Islamic percussion, pesantren atmosphere, female vocal choir, sholawat style, spiritual, warm ambience, rhythmic frame drums, Indonesian Islamic music
+Layanan prima bukan sekadar menyelesaikan pekerjaan administratif, tetapi juga memberikan pengalaman pelayanan yang baik bagi mahasiswa, dosen, dan seluruh pemangku kepentingan.
 
-NASHEED
+### 3. Transformasi Proses Bisnis
 
-Traditional Islamic nasheed, MALE vocal ensemble, only rebana percussion, no modern instruments, no synth, no strings, spiritual Arabic atmosphere, rich vocal harmonies, authentic Middle Eastern percussion, cinematic Islamic choir
+Transformasi digital diperlukan untuk menciptakan proses bisnis administrasi akademik yang lebih efektif dan efisien melalui:
 
-III. DASHBOARD
-Dashboard adalah tampilan halaman utama yang menyajikan informasi penting, data, indikator, dan aktivitas dalam satu tempat sehingga pengguna dapat memantau kondisi serta mengambil keputusan dengan cepat.
-Akademik adalah segala sesuatu yang berkaitan dengan dunia pendidikan, ilmu pengetahuan, pembelajaran, penelitian, dan kegiatan ilmiah yang diselenggarakan oleh lembaga pendidikan, seperti sekolah, perguruan tinggi, atau universitas.
-Pengertian Akademik dalam Perguruan Tinggi
-Dalam konteks universitas, akademik mencakup seluruh kegiatan yang berkaitan dengan proses pendidikan dan pencapaian kompetensi mahasiswa, mulai dari penerimaan mahasiswa hingga kelulusan.
+- Kecepatan: Mempercepat proses pelayanan dan pengolahan data.
+- Keamanan: Menjamin keamanan informasi dan pengendalian akses.
+- Efisiensi: Mengurangi aktivitas manual dan pekerjaan berulang.
+- Integrasi: Menghubungkan data dan informasi antarproses bisnis.
+- Otomatisasi: Mengoptimalkan pekerjaan administratif melalui sistem digital.
+- Pengendalian: Memudahkan monitoring, evaluasi, dan pengambilan keputusan.
 
-IV. RANCANGAN DASHBORD AKADEMIK
+---
 
-Design:
+# II. PEMANFAATAN ARTIFICIAL INTELLIGENCE (AI)
+## Dakwah Tendik: Hibur, Edukasi, dan Berdakwah
 
-fbeuii.blogspot.com
+Pemanfaatan AI tidak hanya berorientasi pada produktivitas pekerjaan, tetapi juga dapat menjadi sarana kreativitas, hiburan positif, edukasi, dan dakwah.
 
-Sampel:
-fbegpt.blogspot.com
-fbegpt-admin.blogspot.com
-password fbeuii
+AI merupakan alat bantu. Pemanfaatannya perlu diarahkan untuk menghasilkan karya yang bermanfaat, inspiratif, dan bernilai positif.
+
+### 1. SUNO AI – Kreasi Musik dan Lagu Religi
+
+Platform: https://suno.com/invite/@energipositif
+
+Pemanfaatan:
+- Membuat lirik lagu bertema dakwah dan nilai-nilai Islam.
+- Mengembangkan syair sholawat dan nasheed.
+- Mengubah lirik menjadi karya musik berbasis AI.
+- Mengembangkan konten dakwah yang kreatif dan mudah diterima masyarakat.
+
+Contoh materi:  
+Pembuatan lirik lagu Islami dengan tema akhlak, kehidupan, pendidikan, keluarga, dan kecintaan kepada Rasulullah ﷺ.
+
+Referensi sampel lirik:  
+https://docs.google.com/spreadsheets/d/1h1njJkZ95pRLc6KFdT75st7nTVnIbqglq6t7q_kXGl8/edit?usp=sharing
+
+Contoh prompt pembuatan lirik:
+
+Buatlah lirik lagu bertema dakwah Islam yang inspiratif, menyentuh hati, mudah dihafalkan, dan mengandung pesan moral serta nilai-nilai keislaman.
+
+Contoh style musik:
+
+A. HADROH
+
+All FEMALE voice, traditional Indonesian hadroh, rebana ensemble, Islamic percussion, pesantren atmosphere,
