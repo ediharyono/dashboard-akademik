@@ -1,10 +1,41 @@
-1. Suno.com
-2. Pixverse.ai
-   (motivaiprivatelimited.sjv.io/xJYPd3)
+COVER:
+
+SHARRING SESSION
+Perancangan Dashboard Akademik
+oleh:
+Edi Haryono
+Kepala Divisi Administrasi Akademik FBE UII
+
+Media Sosial Dakwah:
+facebook: https://www.facebook.com/edi.haryono.92
+youtube: youtube.com/@energipositif
+
+I. PENGANTAR
+APAKAH MAHASISWA UII KAYA?
+
+
+II. PENGGUNAAN AI Dakwah Tendik (Hibur dan Dakwah)
+1. https://suno.com/invite/@energipositif
+
+Buatlah lirik lagu untuk suno: tema: dakwah, islami:
+Sampel: https://docs.google.com/spreadsheets/d/1h1njJkZ95pRLc6KFdT75st7nTVnIbqglq6t7q_kXGl8/edit?usp=sharing
+
+2. Pixverse (motivaiprivatelimited.sjv.io/xJYPd3)
 3. Gemini
+
 Tingkatkan resolusi tertinggi, detail, menggunakan hijab. menggunakan hijab terlaris 2027, warna kekinian. Ukuran 16:9 detai untuk pixverse.ai
 
+STYLE: 
 HADROH
-All female voice, traditional Indonesian hadroh, rebana ensemble, Islamic percussion, pesantren atmosphere, female vocal choir, sholawat style, spiritual, warm ambience, rhythmic frame drums, Indonesian Islamic music
+
+All FEMALE voice, traditional Indonesian hadroh, rebana ensemble, Islamic percussion, pesantren atmosphere, female vocal choir, sholawat style, spiritual, warm ambience, rhythmic frame drums, Indonesian Islamic music
+
 NASHEED
-Traditional Islamic nasheed, male  vocal ensemble, only rebana percussion, no modern instruments, no synth, no strings, spiritual Arabic atmosphere, rich vocal harmonies, authentic Middle Eastern percussion, cinematic Islamic choir
+
+Traditional Islamic nasheed, MALE vocal ensemble, only rebana percussion, no modern instruments, no synth, no strings, spiritual Arabic atmosphere, rich vocal harmonies, authentic Middle Eastern percussion, cinematic Islamic choir
+
+fbeuii.blogspot.com
+
+fbegpt.blogspot.com
+fbegpt-admin.blogspot.com
+password fbeuii
